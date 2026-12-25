@@ -65,8 +65,8 @@ input,textarea,select{font-size:16px}
 .uppercase{letter-spacing:.08em}
 </style>
 <style>
-:root,html[data-theme=charcoal]{--ink:33 33 33;--card:35 35 35;--line:58 58 58;--rose:196 82 214;--gold:240 240 240;--mute:160 160 160;--tx:#f4f4f4;--hi:rgba(255,255,255,.09);--lo:rgba(0,0,0,.65);--on:#fff;--g1:#a24bf0;--g2:#ec4aa6}
-html[data-theme=white]{color-scheme:light;--ink:236 238 242;--card:246 247 250;--line:214 218 226;--rose:36 128 204;--gold:35 38 46;--mute:104 110 122;--tx:#1d1f23;--hi:#fff;--lo:rgba(130,140,160,.45);--on:#08324f;--g1:#d3efff;--g2:#7cc6f5}
+:root,html[data-theme=charcoal]{--ink:33 33 33;--card:35 35 35;--line:58 58 58;--rose:232 232 232;--gold:240 240 240;--mute:160 160 160;--tx:#f4f4f4;--hi:rgba(255,255,255,.09);--lo:rgba(0,0,0,.65);--on:#f5f5f5;--g1:#2e2e2e;--g2:#0c0c0c}
+html[data-theme=white]{color-scheme:light;--ink:236 238 242;--card:246 247 250;--line:214 218 226;--rose:34 36 42;--gold:35 38 46;--mute:104 110 122;--tx:#1d1f23;--hi:#fff;--lo:rgba(130,140,160,.45);--on:#1d1f23;--g1:#ffffff;--g2:#d2d2d2}
 html[data-theme],html[data-theme] body{background:rgb(var(--ink))!important;color:var(--tx)}
 html[data-theme] h1.font-display,html[data-theme] h2.font-display{color:var(--tx)!important;-webkit-text-fill-color:var(--tx)}
 html[data-theme=white] :is(.text-white,[class*="text-[#"]):not(.onimg,.onimg *){color:var(--tx)!important}
@@ -113,6 +113,14 @@ html .jpost:not(.jtext) .jhead :is(span,button){color:#fff!important}
 html .jacts :is(button,small,p){color:#fff!important}
 html .jacts button[aria-label=Like].text-rose{color:#ff5c8a!important}
 .jcap{width:100%;font-size:13px}
+/* Press me button, Uiverse.io by FColombati (ek element par) */
+html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on){background:linear-gradient(135deg,var(--g1),var(--g2))!important;color:var(--on)!important;border:0;border-radius:100em;font-weight:500;letter-spacing:-.03em;transition:box-shadow .25s,transform .25s;
+box-shadow:inset -.05em -.05em .05em rgba(5,5,5,.25),inset 0 0 .05em .2em rgba(255,255,255,var(--a)),inset .025em .05em .1em rgba(255,255,255,var(--b)),inset .12em .12em .12em rgba(255,255,255,var(--a)),inset -.075em -.25em .25em .1em rgba(5,5,5,.25),0 0 0 .15em rgba(0,0,0,var(--r)),0 .05em .05em -.01em #050505,.15em .3em .1em -.01em rgba(5,5,5,.25)!important}
+html[data-theme=charcoal]{--a:.08;--b:.35;--r:.75}
+html[data-theme=white]{--a:.5;--b:1;--r:.3}
+html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on):active:not(:disabled){transform:scale(.975);
+box-shadow:inset .1em .15em .05em rgba(5,5,5,.75),inset -.025em -.03em .05em .025em rgba(5,5,5,.5),inset .25em .25em .2em rgba(5,5,5,.5),inset 0 0 .05em .5em rgba(255,255,255,.15),inset -.075em -.12em .2em .1em rgba(5,5,5,.25),0 0 0 .15em rgba(0,0,0,var(--r))!important}
+html[data-theme] .bg-rose:not(button,label){color:rgb(var(--ink))!important}
 </style>
 <script>
 // Theme ko load hote hi lagata hai aur yaad rakhta hai
