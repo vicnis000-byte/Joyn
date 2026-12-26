@@ -113,13 +113,13 @@ html .jpost:not(.jtext) .jhead :is(span,button){color:#fff!important}
 html .jacts :is(button,small,p){color:#fff!important}
 html .jacts button[aria-label=Like].text-rose{color:#ff5c8a!important}
 .jcap{width:100%;font-size:13px}
-/* Press me button, Uiverse.io by FColombati (ek element par) */
-html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on){background:linear-gradient(135deg,var(--g1),var(--g2))!important;color:var(--on)!important;border:0;border-radius:100em;font-weight:500;letter-spacing:-.03em;transition:box-shadow .25s,transform .25s;
-box-shadow:inset -.05em -.05em .05em rgba(5,5,5,.25),inset 0 0 .05em .2em rgba(255,255,255,var(--a)),inset .025em .05em .1em rgba(255,255,255,var(--b)),inset .12em .12em .12em rgba(255,255,255,var(--a)),inset -.075em -.25em .25em .1em rgba(5,5,5,.25),0 0 0 .15em rgba(0,0,0,var(--r)),0 .05em .05em -.01em #050505,.15em .3em .1em -.01em rgba(5,5,5,.25)!important}
-html[data-theme=charcoal]{--a:.08;--b:.35;--r:.75}
-html[data-theme=white]{--a:.5;--b:1;--r:.3}
-html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on):active:not(:disabled){transform:scale(.975);
-box-shadow:inset .1em .15em .05em rgba(5,5,5,.75),inset -.025em -.03em .05em .025em rgba(5,5,5,.5),inset .25em .25em .2em rgba(5,5,5,.5),inset 0 0 .05em .5em rgba(255,255,255,.15),inset -.075em -.12em .2em .1em rgba(5,5,5,.25),0 0 0 .15em rgba(0,0,0,var(--r))!important}
+/* From Uiverse.io by Niranjan360 - https://uiverse.io/Niranjan360/cowardly-robin-27
+   MIT License, Copyright (c) Niranjan360 (Niranjan gowda) */
+html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on){background:radial-gradient(circle closest-side,gold 98%,transparent) 50% 90px/300px 300px no-repeat #000!important;color:gold!important;border:2px solid gold!important;border-radius:20px!important;font-weight:500;letter-spacing:1px;box-shadow:none!important;transition:background-position .2s linear .1s,color .2s linear .1s,letter-spacing .2s linear .1s,box-shadow .1s linear .1s}
+html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on) *{color:inherit!important}
+html[data-theme] :is(button.bg-rose,button.bg-gold,label.bg-rose,.jnav button.on):is(:hover,:active):not(:disabled){background-position:50% -20px!important;color:#000!important;letter-spacing:2.5px;box-shadow:0 0 20px gold!important}
+html[data-theme] .jnav button.on{letter-spacing:0}
+html[data-theme] .jnav button.on i{background:currentColor}
 html[data-theme] .bg-rose:not(button,label){color:rgb(var(--ink))!important}
 </style>
 <script>
